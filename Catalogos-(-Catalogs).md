@@ -1,0 +1,172 @@
+[get_tags]
+
+obtener el listado del catalogo de Tags
+
+
+Request :
+
+POST :
+
+ http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_tags
+
+
+response : 
+
+
+```json
+[
+   
+]
+```
+
+
+[get_section]
+
+obtener el listado del catalogo de secciones
+
+
+Request :
+
+POST : 
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_section
+
+
+response : 
+
+
+```json
+[
+    {
+        "id": "estados ",
+        "description": "Estados",
+        "friendlyUrl": "estados"
+    },
+    {
+        "id": "noticias",
+        "description": "Noticias",
+        "friendlyUrl": "noticias"
+    },
+    {
+        "id": "opinion ",
+        "description": "Opinion",
+        "friendlyUrl": "opinion"
+    },
+    {
+        "id": "programas",
+        "description": "Programas",
+        "friendlyUrl": "programas"
+    }
+]
+```
+
+
+[get_users]
+
+obtener el listado del catalogo de usuarios
+
+
+Request :
+
+POST : 
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_users
+
+
+response : 
+
+
+```json
+[
+    {
+        "idUser": "user1",
+        "name": "jesus macias"
+    }
+]
+```
+
+
+
+
+[get_categories]
+
+obtener el listado de las categorias sin ningun filtro o parametro
+
+
+Request :
+
+POST : 
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_categories/
+
+
+response : 
+
+
+```json
+[
+    {
+        "fcIdCategoria": "aguascalientes",
+        "fcDescripcion": "Aguascalientes",
+        "fcFriendlyUrl": "aguascalientes",
+        "fcRutaDfp": "/UnoTV/noticias/estados/",
+        "fiEstatus": 1,
+        "fiRegistros": null,
+        "fcIdSeccion": "estados"
+    }
+]
+```
+
+[get_categories]
+
+obtener el listado de las categorias por seccion 
+
+
+Request :
+
+POST : 
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_categories/{idSeccion}
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_categories/estados
+
+
+response : 
+
+
+```json
+[
+    {
+        "id": "aguascalientes",
+        "description": "Aguascalientes",
+        "friendlyUrl": "aguascalientes"
+    }
+]
+```
+
+
+
+[get_video_pcode]
+
+obtener el listado de get_video_pcode
+
+
+Request :
+
+POST : 
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/catalogs/get_video_pcode
+
+
+response : 
+
+
+```json
+[
+    {
+        "fcIdPcode": "code1",
+        "fcPcode": "code1",
+        "fiEstatus": 1
+    }
+]
+```
