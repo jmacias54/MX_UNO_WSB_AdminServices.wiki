@@ -5,7 +5,8 @@ items
 
 Request :
 
-POST: http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items
+POST: 
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items
 
 
 ```json
@@ -176,7 +177,8 @@ response :
 
 Request :
 
-POST: http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items_search
+POST: 
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items_search
 
 
 ```json
@@ -222,7 +224,8 @@ response :
 
 Request :
 
-POST: http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items_filter
+POST:
+ http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items_filter
 
 
 ```json
