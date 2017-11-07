@@ -6,6 +6,7 @@ items
 Request :
 
 POST: 
+
 http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items
 
 
@@ -178,6 +179,7 @@ response :
 Request :
 
 POST: 
+
 http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items_search
 
 
@@ -225,6 +227,7 @@ response :
 Request :
 
 POST:
+
  http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_list_items_filter
 
 
