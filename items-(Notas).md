@@ -120,15 +120,14 @@ POST:
 
 ```json
 {
-    "type": "infografia",
-    "id": "deportes",
-    "status": null,
-    "dateFrom": "2017-04-25",
-    "dateTo": "2017-11-06",
-    "limit": 15,
-    "page": 3
+	"type": "categoria",
+	"id": "nacional",
+	"status": "",
+	"dateFrom": "",
+	"dateTo": "",
+	"limit": 10,
+	"page": 1
 }
-
 ```
 
 
@@ -137,20 +136,20 @@ response :
 
 ```json
 
-   [
+[
     {
-        "id": "000ed99e-c939-43ab-9784-733daaa622bd",
-        "title": "Mejorarán embarcaciones de pescadores en Tlaxcala",
-        "description": "Con una inversión de 96 mil pesos.",
-        "date": "2017-04-25 13:30:21.0",
+        "id": "001348e4-42b9-4caf-9eca-cd78ab0ef887",
+        "title": "Test Nota 01",
+        "description": "Descripción Test Nota 01",
+        "date": "2017-11-15 12:36:23.0",
         "typeItem": "imagen",
-        "image": null,
-        "idSection": "estados",
-        "idCategories": "tlaxcala",
-        "descCategories": "Tlaxcala",
-        "descSection": "Estados",
-        "urlItem": null,
-        "status": 0
+        "image": "/imagenes/105316-Principal.jpg",
+        "idSection": "noticias",
+        "idCategories": "nacional",
+        "descCategories": "Nacional",
+        "descSection": "Noticias",
+        "urlItem": "test-nota-01",
+        "status": "PUB"
     }
 ]
 
