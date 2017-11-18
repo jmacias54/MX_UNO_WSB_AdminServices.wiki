@@ -15,7 +15,26 @@ response :
 
 ```json
 [
-   
+    {
+        "id": "cdmx",
+        "description": "ciudad de mexico"
+    },
+    {
+        "id": "deportes",
+        "description": "deportes"
+    },
+    {
+        "id": "mex",
+        "description": "mexico"
+    },
+    {
+        "id": "nfl",
+        "description": "national football league"
+    },
+    {
+        "id": "pats",
+        "description": "patriotas"
+    }
 ]
 ```
 
