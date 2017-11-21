@@ -1,5 +1,23 @@
 items
 
+[get_no_notas]
+
+
+POST: 
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_no_notas/{date}
+
+Request:
+
+http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/items/get_no_notas/2017-11-21
+
+Response : 
+
+
+```json
+2
+
+```
+
 
 [get_list_items]
 
