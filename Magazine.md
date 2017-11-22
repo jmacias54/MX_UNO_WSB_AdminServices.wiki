@@ -95,31 +95,6 @@ Response :
 
 
 
-[ get_magazine ]
-
-POST  
-http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/magazine/get_magazine/{idMagazine}
-
-Request :  
-http://dev-unotv.tmx-internacional.net/MX_UNO_WSB_AdminServices/rest/magazine/get_magazine/magazine-home
-
-
-
-Response : 
-
-```json
-{
-    "fcIdMagazine": "magazine-home",
-    "fcDescripcion": "Magazine Home",
-    "fiRegistros": 15,
-    "fiEstatus": 1
-}
-```
-
-
-
-
-
 [save_magazine ]
 
 POST 
