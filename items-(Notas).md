@@ -113,15 +113,16 @@ response :
         "id": "001348e4-42b9-4caf-9eca-cd78ab0ef887",
         "title": "Test Nota 01",
         "description": "Descripción Test Nota 01",
-        "date": "2017-11-15 12:36:23.0",
+        "date": "2017-11-21 15:15:12.0",
         "typeItem": "imagen",
-        "image": "/imagenes/105316-Principal.jpg",
+        "image": "105374-Principal.jpg",
         "idSection": "noticias",
         "idCategories": "nacional",
         "descCategories": "Nacional",
         "descSection": "Noticias",
-        "urlItem": "test-nota-01",
-        "status": "PUB"
+        "urlItem": "test-nota-5",
+        "status": "PUB",
+        "user": "avilesf"
     }
 ]
 
@@ -161,17 +162,17 @@ response :
         "id": "001348e4-42b9-4caf-9eca-cd78ab0ef887",
         "title": "Test Nota 01",
         "description": "Descripción Test Nota 01",
-        "date": "2017-11-15 12:36:23.0",
+        "date": "2017-11-21 15:15:12.0",
         "typeItem": "imagen",
-        "image": "/imagenes/105316-Principal.jpg",
+        "image": "105374-Principal.jpg",
         "idSection": "noticias",
         "idCategories": "nacional",
         "descCategories": "Nacional",
         "descSection": "Noticias",
-        "urlItem": "test-nota-01",
-        "status": "PUB"
+        "urlItem": "test-nota-5",
+        "status": "PUB",
+        "user": "avilesf"
     }
 ]
-
 ```
 
